@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyPulse Weather</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+    </div>
+
+    <main class="weather-app">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span>☁</span>
+                <div>
+                    <h1>SkyPulse</h1>
+                    <p>Weather Intelligence</p>
+                </div>
+            </div>
+
+            <div class="live">
+                <span></span>
+                LIVE
+            </div>
+        </header>
+
+
+        <!-- Search -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search city..."
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- Main Weather -->
+        <section class="weather-card">
+
+            <div class="location">
+                <span>📍</span>
+                <div>
+                    <h2 id="city">Dhaka</h2>
+                    <p id="date">Tuesday, August 25</p>
+                </div>
+            </div>
+
+
+            <div class="main-weather">
+
+                <div class="weather-icon" id="weatherIcon">
+                    ☀️
+                </div>
+
+                <div class="temperature">
+                    <span id="temperature">31</span>
+                    <sup>°C</sup>
+                </div>
+
+                <div class="condition">
+                    <h3 id="condition">Sunny</h3>
+                    <p>Feels like <span id="feels">34</span>°C</p>
+                </div>
+
+            </div>
+
+
+            <!-- Weather Stats -->
+            <div class="stats">
+
+                <div class="stat">
+                    <div class="stat-icon">💧</div>
+                    <div>
+                        <span>Humidity</span>
+                        <strong id="humidity">65%</strong>
+                    </div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-icon">💨</div>
+                    <div>
+                        <span>Wind</span>
+                        <strong id="wind">14 km/h</strong>
+                    </div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-icon">👁️</div>
+                    <div>
+                        <span>Visibility</span>
+                        <strong id="visibility">10 km</strong>
+                    </div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-icon">☀️</div>
+                    <div>
+                        <span>UV Index</span>
+                        <strong id="uv">6</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecast -->
+        <section class="forecast-section">
+
+            <div class="section-title">
+                <h2>5-Day Forecast</h2>
+                <span>Next days</span>
+            </div>
+
+            <div class="forecast" id="forecast">
+
+                <div class="forecast-card">
+                    <span>Wed</span>
+                    <strong>🌤️</strong>
+                    <b>30°</b>
+                    <small>24°</small>
+                </div>
+
+                <div class="forecast-card">
+                    <span>Thu</span>
+                    <strong>☀️</strong>
+                    <b>32°</b>
+                    <small>25°</small>
+                </div>
+
+                <div class="forecast-card">
+                    <span>Fri</span>
+                    <strong>🌧️</strong>
+                    <b>29°</b>
+                    <small>23°</small>
+                </div>
+
+                <div class="forecast-card">
+                    <span>Sat</span>
+                    <strong>⛈️</strong>
+                    <b>28°</b>
+                    <small>22°</small>
+                </div>
+
+                <div class="forecast-card">
+                    <span>Sun</span>
+                    <strong>☀️</strong>
+                    <b>33°</b>
+                    <small>25°</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Sunrise -->
+        <section class="sun-section">
+
+            <div class="sun-card">
+                <div class="sun-icon">🌅</div>
+
+                <div>
+                    <span>Sunrise</span>
+                    <strong>5:32 AM</strong>
+                </div>
+            </div>
+
+            <div class="sun-line">
+                <div class="sun"></div>
+            </div>
+
+            <div class="sun-card">
+                <div class="sun-icon">🌇</div>
+
+                <div>
+                    <span>Sunset</span>
+                    <strong>6:25 PM</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>SkyPulse © 2026 • Weather made simple</p>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
